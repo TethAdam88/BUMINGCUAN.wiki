@@ -1,2 +1,2 @@
 INI INTAR DIISIN SEKARANG MASIH DEFAULT . 
-KHUSU BUAT [BUMINGCUAN SLOT](https://www.bumingcuan.com)
+KHUSU BUAT [BUMINGCUAN SLOT](https://bumingcuan.com)
